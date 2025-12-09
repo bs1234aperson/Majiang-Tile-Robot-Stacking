@@ -1,0 +1,1 @@
+This is programmed in python.  It moves to a location specified in PicLoc and takes a photo.  It then looks for red markers specified in beginning of program as Mark#XY with 1 being top left. It then calculates position of blue Majiang tiles relative to those markers.  Then it picks up the tile and stacks them in a separate location before repeating the process.
